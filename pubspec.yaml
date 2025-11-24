@@ -1,0 +1,58 @@
+name: terroir_vine
+description: "A mobile app for wine enthusiasts to explore Burgundy's vineyards with unprecedented granularity and community features."
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # Map and Geo
+  flutter_map: ^8.1.1
+  latlong2: ^0.9.0
+  geolocator: ^14.0.0
+  
+  # Backend & State
+  supabase_flutter: ^2.0.0
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.5
+  
+  # UI Components
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  google_fonts: ^6.1.0
+  glassmorphism: ^3.0.0
+  animated_text_kit: ^4.2.2
+  
+  # Navigation & Routing
+  go_router: ^15.1.2
+  
+  # Utils
+  intl: ^0.20.2
+  logger: ^2.0.2
+  shared_preferences: ^2.5.2
+  supabase_auth_ui: ^0.5.4
+  flutter_dotenv: ^5.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/onboarding/
+    - assets/icons/
+    - assets/data/
+    - .env
